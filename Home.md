@@ -1,4 +1,4 @@
-![OCP-ready-logo-horz](https://github.com/opencomputeproject/OCP-Ready-Facility-Recognition-Program/assets/111308254/6795fdfb-cc66-428a-b5d6-b8b20de7ac9c)
+<img src="https://github.com/opencomputeproject/OCP-Ready-Facility-Recognition-Program/assets/111308254/6795fdfb-cc66-428a-b5d6-b8b20de7ac9c" width="125" alt="OCP Ready Facility Recognition Program logo" />
 
 # Welcome to the OCP Data Center Facility Project: OCP Ready<sup>&trade;</sup> Program Information WIKI!
 
