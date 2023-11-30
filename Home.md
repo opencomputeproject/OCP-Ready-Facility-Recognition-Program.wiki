@@ -1,3 +1,5 @@
+![OCP-ready-logo-horz](https://github.com/opencomputeproject/OCP-Ready-Facility-Recognition-Program/assets/111308254/6795fdfb-cc66-428a-b5d6-b8b20de7ac9c)
+
 # Welcome to the OCP Data Center Facility Project: OCP Ready<sup>&trade;</sup> Program Information WIKI!
 
 *Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
